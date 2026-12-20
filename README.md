@@ -11,8 +11,11 @@
 <br/>
 
 <!-- Social badges row -->
+<a href="https://portfolio.jamjama.net" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-portfolio.jamjama.net-2c5364?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+</a>
 <a href="https://www.jamjama.net" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-jamjama.net-2c5364?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+  <img src="https://img.shields.io/badge/Founder-Jamjama_Engineering_Services-0f2027?style=for-the-badge&logo=lightning&logoColor=white" />
 </a>
 <a href="https://twitter.com/ayoubjamjama" target="_blank">
   <img src="https://img.shields.io/badge/Twitter-@ayoubjamjama-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
@@ -32,11 +35,13 @@
 name: Ayoub JAMJAMA
 location: Morocco 🇲🇦
 role: Electrical Engineer
+founder: Jamjama Engineering Services (jamjama.net)
+portfolio: portfolio.jamjama.net
 focus:
   - Embedded Systems & IoT
   - Power Electronics
   - Full-Stack Web Development
-currently_building: "Projects at jamjama.net"
+currently_building: "Jamjama Engineering Services — jamjama.net"
 open_to: Collaboration & Opportunities
 ```
 
@@ -107,8 +112,11 @@ open_to: Collaboration & Opportunities
 
 ### 🌐 Find me around the web
 
+<a href="https://portfolio.jamjama.net" target="_blank">
+  <img src="https://img.shields.io/badge/🔗_portfolio.jamjama.net-Visit_Portfolio-2c5364?style=for-the-badge" />
+</a>
 <a href="https://www.jamjama.net" target="_blank">
-  <img src="https://img.shields.io/badge/🔗_jamjama.net-Visit_Portfolio-2c5364?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/⚡_jamjama.net-Jamjama_Engineering_Services-0f2027?style=for-the-badge" />
 </a>
 
 <br/><br/>
